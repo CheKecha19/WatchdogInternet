@@ -1,0 +1,28 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+artifacts/
+TestResults/
+*.nupkg
+*.snupkg
+
+# IDE and user-specific files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local application data and diagnostics
+watchdog.log*
+config.json
+history.csv
+diagnostics.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
